@@ -1,4 +1,3 @@
-```md
 <h1 align="center">Milad Motaharian</h1>
 
 <p align="center">
