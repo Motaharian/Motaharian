@@ -44,14 +44,6 @@ I'm interested in building useful things, understanding how systems work, and ex
 
 Developing custom trading utilities, charting tools, indicators, and analytical workflows with an emphasis on usability, performance, and precision.
 
-**Smart Swings Pro**
-
-Exploring market structure visualization, swing detection, and multi-timeframe analysis.
-
-**Mi Assistant**
-
-A broader software project focused on bringing together practical tools, interactive features, and a streamlined user experience.
-
 **Trading Research & Backtesting**
 
 Working on systematic strategy development, performance analysis, trade journaling, and data-driven improvement.
