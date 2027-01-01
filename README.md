@@ -10,23 +10,15 @@ I build practical software tools and thoughtful interfaces at the intersection o
 Turning ideas into functional products through creativity, logic, and continuous experimentation.
 </p>
 
-<p>
-<a href="https://github.com/Motaharian">
-<img src="https://img.shields.io/badge/GitHub-Motaharian-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-<a href="https://t.me/Motahariane">
-<img src="https://img.shields.io/badge/Telegram-Connect-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"/>
-</a>
-<a href="https://www.instagram.com/Motaharian_/">
-<img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"/>
-</a>
-<a href="https://x.com/Motahariane">
-<img src="https://img.shields.io/badge/X-@Motahariane-000000?style=flat-square&logo=x&logoColor=white" alt="X"/>
-</a>
-<a href="mailto:MiladMotaharian@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Gmail"/>
-</a>
-</p>
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-Motaharian-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Motaharian)
+[![Telegram](https://img.shields.io/badge/Telegram-Connect-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/Motahariane)
+[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/Motaharian_/)
+[![X](https://img.shields.io/badge/X-@Motahariane-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/Motahariane)
+[![Gmail](https://img.shields.io/badge/Gmail-Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:MiladMotaharian@gmail.com)
+
+</div>
 
 </div>
 
