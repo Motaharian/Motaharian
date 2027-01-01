@@ -1,6 +1,6 @@
 <div align="center">
 
-# MILAD MOTAHARIAN
+# Milad Motaharian
 
 **Designer · Developer · Trader**
 
