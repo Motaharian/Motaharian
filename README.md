@@ -15,7 +15,7 @@ Turning ideas into functional products through creativity, logic, and continuous
 [![GitHub](https://img.shields.io/badge/GitHub-Motaharian-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Motaharian)
 [![Telegram](https://img.shields.io/badge/Telegram-Connect-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/Motahariane)
 [![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/Motaharian_/)
-[![](https://img.shields.io/badge/X-@Motahariane-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/Motahariane)
+[![X](https://img.shields.io/badge/X-@Motahariane-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/Motahariane)
 [![Gmail](https://img.shields.io/badge/Gmail-Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:MiladMotaharian@gmail.com)
 
 </div>
